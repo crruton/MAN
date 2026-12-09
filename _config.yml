@@ -1,0 +1,19 @@
+# GitHub Pages (Jekyll) settings for https://crruton.github.io/MAN/
+title: "MAN — My Anti-Neuroslop"
+description: "Скилл, который находит и переписывает нейрослоп в русских текстах: 37 маркеров, карта ИИ-лексики, чек-лист и CLI."
+url: "https://crruton.github.io"
+baseurl: "/MAN"
+lang: ru
+locale: ru_RU
+author: crruton
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - cli
+  - npm
+  - installer
+  - tests
+  - scripts
+  - package.json
