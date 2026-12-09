@@ -2,6 +2,12 @@
 
 Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/), версии — [SemVer](https://semver.org/lang/ru/).
 
+## [Unreleased]
+
+### Добавлено
+
+- Индексация сайта в поисковиках: `sitemap.xml` (jekyll-sitemap), `robots.txt`, SEO-разметка (jekyll-seo-tag) и ключ IndexNow для Яндекса.
+
 ## [1.0.0] — 2026-11-26
 
 ### Добавлено
